@@ -1,0 +1,28 @@
+# FinSight: Financial Data & Portfolio Analytics
+
+A web app that analyses company, sector and portfolio performance using MySQL, SQL and Streamlit.
+
+> **Note:** Prices, volumes, investors and transactions are simulated sample data.
+
+## Features
+- **Dashboard:** totals, top 5 companies, sector performance, portfolio summary
+- **Company analysis:** latest, average, highest and lowest price, daily return, charts
+- **Sector analysis:** company count, average return, volume, sector comparison
+- **Portfolio analysis:** investment value, profit/loss, allocation, sector exposure
+
+## Tech Stack
+Python, Streamlit, MySQL, Pandas, Plotly, Git
+
+## Architecture
+MySQL → SQL queries → Python and Pandas → Streamlit and Plotly
+
+## Database
+Tables: `companies`, `stock_prices`, `benchmark_prices`, `investors`, `portfolios`, `holdings`, `transactions`
+
+## SQL Concepts Used
+JOIN, GROUP BY, HAVING, CASE, subqueries, CTEs, window functions (LAG, RANK), parameterized queries
+
+## Future Improvements
+- Use real historical market data
+- Compare portfolios with the benchmark
+- Add tests and faster queries for large data
