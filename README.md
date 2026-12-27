@@ -39,3 +39,16 @@ Requires Python, MySQL 8 and a local `root` user.
 4. Install the libraries: `pip install -r requirements.txt`
 5. Generate the sample prices: `python load_prices.py`
 6. Start the app: `streamlit run app.py`
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Company Analysis
+![Company analysis](screenshots/company.png)
+
+### Sector Analysis
+![Sector analysis](screenshots/sector.png)
+
+### Portfolio Analysis
+![Portfolio analysis](screenshots/portfolio.png)
